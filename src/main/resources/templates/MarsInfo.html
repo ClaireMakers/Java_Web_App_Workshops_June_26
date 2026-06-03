@@ -1,10 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Mars Info</title>
 </head>
 <body>
-$END$
+<h1>Mars Info</h1>
+
+<p th:text=${marsDescription}>Let's see if overwritten</p>
+<p>This is not from the database</p>
+
 </body>
 </html>
