@@ -1,0 +1,1 @@
+CREATE TABLE planets(id bigserial PRIMARY KEY, description varchar(1000), name varchar(100));

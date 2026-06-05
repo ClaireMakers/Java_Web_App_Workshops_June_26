@@ -1,0 +1,1 @@
+INSERT INTO planets (name, description) VALUES ('Mars', 'The planet Mars is half the size of the Earth');
