@@ -12,8 +12,13 @@ public class Planet {
     private String description;
     private String name;
 
-    public Planet(String description) {
+    public Planet() {
+
+    }
+
+    public Planet(String description, String name) {
         this.description = description;
+        this.name = name;
     }
 
     public String getDescription () {
@@ -26,5 +31,9 @@ public class Planet {
 
     public void setDescription (String newDescription) {
         description = newDescription;
+    }
+
+    public void setName(String name) {
+        this.name = name;
     }
 }
